@@ -1,0 +1,68 @@
+RULE SEARCH lines [20, 50, 100, 150, 200, 250] tfs ['5m', '15m', '60m'] modes fade/break, k 1/2/3, m 0.5/1/1.5
+  done 5m EMA20: cumulative configs 6786, step1 survivors 0
+  done 5m EMA50: cumulative configs 13572, step1 survivors 0
+  done 5m EMA100: cumulative configs 20358, step1 survivors 0
+  done 5m EMA150: cumulative configs 27144, step1 survivors 0
+  done 5m EMA200: cumulative configs 33930, step1 survivors 0
+  done 5m EMA250: cumulative configs 40716, step1 survivors 1
+  done 15m EMA20: cumulative configs 47502, step1 survivors 1
+  done 15m EMA50: cumulative configs 54288, step1 survivors 1
+  done 15m EMA100: cumulative configs 61074, step1 survivors 1
+  done 15m EMA150: cumulative configs 67860, step1 survivors 1
+  done 15m EMA200: cumulative configs 74646, step1 survivors 1
+  done 15m EMA250: cumulative configs 81432, step1 survivors 1
+  done 60m EMA20: cumulative configs 88218, step1 survivors 1
+  done 60m EMA50: cumulative configs 95004, step1 survivors 1
+  done 60m EMA100: cumulative configs 101790, step1 survivors 1
+  done 60m EMA150: cumulative configs 108576, step1 survivors 1
+  done 60m EMA200: cumulative configs 115362, step1 survivors 1
+  done 60m EMA250: cumulative configs 122148, step1 survivors 1
+
+Configs tried: 122148. Step 1 (TRAIN n>=100, t>3): 1  (expected false positives at t>3 one-sided under null ~ 165 upper bound if all independent)
+Step 2 (VAL t>2): 0
+Step 3 (ES DEV t>2): 0
+tf   N  mode  k    m                     filt  n_tr  avg_tr  t_tr  n_va  avg_va  t_va  n_es  avg_es  t_es
+5m 250 break  2 1.50 vol_ratio=T3 & consec=4+   109   72.73  3.12    51  -41.64 -0.50   137   19.25  0.69
+
+ML SEARCH (walk-forward, OOS 2018..2023-11)
+  done 5m EMA20
+  done 5m EMA50
+  done 5m EMA100
+  done 5m EMA150
+  done 5m EMA200
+  done 5m EMA250
+  done 15m EMA20
+  done 15m EMA50
+  done 15m EMA100
+  done 15m EMA150
+  done 15m EMA200
+  done 15m EMA250
+  done 60m EMA20
+  done 60m EMA50
+  done 60m EMA100
+  done 60m EMA150
+  done 60m EMA200
+  done 60m EMA250
+ML configs: 144
+ tf   N  mode  k  thr  n_tr  avg_tr  t_tr  n_va  avg_va  t_va  n_es  avg_es  t_es
+ 5m  20  fade  2 0.60     2  231.20  7.80     6 -632.19 -1.38     6  224.81  1.05
+60m 200  fade  1 0.55    25  377.36  2.61    29  -35.96 -0.12    60  -34.26 -0.32
+60m  20  fade  1 0.55    55  225.25  1.98    72 -328.71 -1.96    91 -127.56 -1.58
+60m 250 break  2 0.55    18  585.43  1.95    27 -571.06 -1.47    34  -39.23 -0.19
+60m 100  fade  1 0.55    47  259.79  1.95    63 -368.95 -1.37   124   62.32  0.91
+15m 250  fade  2 0.60    11  335.05  1.87     8 -246.55 -0.53    11 -401.46 -1.46
+60m 200  fade  2 0.55     2 1422.48  1.83     6 -946.12 -1.08    17 -169.73 -0.59
+ 5m  50 break  1 0.60   240   28.88  1.72   276   20.38  0.77   297   -1.00 -0.08
+ 5m 150  fade  2 0.60     7  135.70  1.52    12  263.25  1.82    16  216.11  1.50
+60m  20  fade  1 0.60    35  223.16  1.49    57 -238.11 -1.27    57 -111.74 -1.24
+ 5m 250 break  1 0.60   229   28.62  1.40   207  -48.74 -1.07   379  -13.13 -0.95
+60m 100  fade  1 0.60    32  240.69  1.40    46 -145.16 -0.54    89  103.09  1.35
+15m 100  fade  2 0.55    33  229.75  1.21    32 -293.23 -1.52    64  -40.78 -0.89
+15m 200  fade  1 0.55   173   41.13  1.18   190  -53.82 -0.99   334   15.91  0.71
+15m 250  fade  1 0.60   110   50.42  1.09   103   60.36  0.85   252  -36.02 -1.25
+60m 200  fade  1 0.60    11  277.41  1.01    19  242.11  1.06    43 -145.84 -1.13
+15m  20 break  2 0.60    17  166.10  1.01    12   68.19  0.24     7  152.61  0.82
+60m 150  fade  1 0.55    36  209.48  0.97    33 -592.41 -1.93   137   19.14  0.30
+15m 200  fade  1 0.60   111   43.05  0.92   125  -36.18 -0.55   207   30.82  1.11
+60m 250 break  2 0.60    13  324.81  0.90    17 -221.50 -0.39    16 -116.00 -0.34
+ML step1 0  step2 0  step3 0

@@ -1,0 +1,43 @@
+﻿Loss scale: 2  (v2 PREREG_ADAPT_V2.md)
+Data (DEV-truncated): 3253 aligned days 2010-06-07 -> 2022-12-30
+Zeroed roll days: NQ 51, ES 51
+No-lookahead assert: 25 random days OK (features + rule experts); ML embargo asserted per retrain
+
+DEV 2014-01-01 -> 2022-12-31 (NQ, $20/pt, $9.50/contract traded)
+  ADAPTIVE        net=$  154,456  ann=$  16,712  vol=$  27,995  Sharpe= 0.60  t= 1.81  maxDD=$  -36,534  |expo|=0.69  contracts/yr=  58.9
+  FROZEN_EQUAL    net=$   83,384  ann=$   9,022  vol=$  25,572  Sharpe= 0.35  t= 1.07  maxDD=$  -42,542  |expo|=0.53  contracts/yr=  95.9
+  ADAPTIVE_NO_ML  net=$  132,984  ann=$  14,389  vol=$  28,282  Sharpe= 0.51  t= 1.55  maxDD=$  -40,280  |expo|=0.68  contracts/yr=  66.0
+  ML_ONLY         net=$   19,811  ann=$   2,144  vol=$  31,146  Sharpe= 0.07  t= 0.21  maxDD=$  -75,168  |expo|=0.59  contracts/yr=  98.0
+  BUY_HOLD        net=$  121,646  ann=$  13,162  vol=$  40,865  Sharpe= 0.32  t= 0.98  maxDD=$ -137,650  |expo|=1.00  contracts/yr=   0.1
+  net $ by year:
+          ADAPTIVE  FROZEN_EQUAL  ADAPTIVE_NO_ML  ML_ONLY  BUY_HOLD
+ts_event                                                           
+2014        9076.0        9779.0          7390.0   6926.0   15766.0
+2015       -8694.0        -294.0          -914.0    550.0    5730.0
+2016      -14994.0      -13490.0         -8512.0  -5175.0    3185.0
+2017       20302.0       14521.0         16597.0  13356.0   27385.0
+2018      -14672.0       -6750.0        -20156.0   -625.0     990.0
+2019       24678.0       18258.0         22240.0  33119.0   41220.0
+2020       75673.0       10428.0         54256.0   1513.0   81190.0
+2021       43772.0       47697.0         36756.0  28403.0   73625.0
+2022       19314.0        3236.0         25328.0 -58256.0 -127445.0
+
+ADAPTIVE weights (K=11): final / time-average / by year-end
+ts_event           final    avg   2014   2015   2016   2017   2018   2019   2020   2021   2022
+ALWAYS_LONG        0.069  0.131  0.201  0.107  0.097  0.146  0.106  0.137  0.139  0.116  0.069
+CASH               0.084  0.070  0.042  0.078  0.078  0.075  0.091  0.071  0.071  0.073  0.084
+TREND_SMA200       0.085  0.124  0.201  0.095  0.086  0.142  0.096  0.126  0.133  0.115  0.085
+TSMOM_252          0.101  0.118  0.201  0.098  0.075  0.139  0.108  0.104  0.127  0.115  0.101
+TSMOM_21           0.078  0.082  0.044  0.067  0.060  0.071  0.081  0.092  0.082  0.067  0.078
+MEANREV_5          0.101  0.075  0.026  0.112  0.154  0.066  0.086  0.060  0.083  0.095  0.101
+VOL_TARGETED_LONG  0.085  0.082  0.044  0.068  0.064  0.089  0.091  0.108  0.097  0.096  0.085
+COIN_A             0.112  0.084  0.061  0.035  0.121  0.081  0.096  0.052  0.087  0.095  0.112
+COIN_B             0.117  0.073  0.057  0.076  0.067  0.043  0.086  0.068  0.049  0.076  0.117
+COIN_C             0.089  0.075  0.045  0.143  0.130  0.073  0.066  0.087  0.052  0.077  0.089
+ML_GBM             0.080  0.086  0.081  0.120  0.068  0.077  0.094  0.096  0.080  0.076  0.080
+
+ADAPTIVE_NO_ML final weights: {'ALWAYS_LONG': 0.075, 'CASH': 0.091, 'TREND_SMA200': 0.092, 'TSMOM_252': 0.109, 'TSMOM_21': 0.085, 'MEANREV_5': 0.11, 'VOL_TARGETED_LONG': 0.092, 'COIN_A': 0.122, 'COIN_B': 0.126, 'COIN_C': 0.097}
+
+STAGE a: FAIL - Sharpe 0.60 (>0.6), t 1.81 (>2.5), positive years 6/9 (>=5)
+
+VERDICT: stopped at stage a. NO EDGE. Hold-out stays sealed.

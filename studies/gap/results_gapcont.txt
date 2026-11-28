@@ -1,0 +1,53 @@
+=== GAP CONTINUATION — DEV GATE 2015-01..2023-11 (PREREG_GAPCONT.md). Unit tests passed.
+Note: hypothesis was generated on this DEV data; DEV is a gate, the sealed hold-out decides.
+
+NWOG_C1_MIRROR
+  NQ                   n= 130 net=$   12,940 avg=$   99.5 win= 61.5% PF=1.31 t= 1.17 Sharpe= 0.39 maxDD=$ -10,934 | long n=64 $7,844 t=1.50 | short n=66 $5,096 t=0.52 | exits={'target': 0.56, 'stop': 0.33, 'time': 0.11}
+    by year: 2016:1,736  2017:589  2018:1,642  2019:5,169  2020:-2,026  2021:-2,131  2022:6,471  2023:1,490
+  ES                   n= 109 net=$   -2,296 avg=$  -21.1 win= 51.4% PF=0.93 t=-0.25 Sharpe=-0.08 maxDD=$  -9,248 | long n=45 $-1,468 t=-0.46 | short n=64 $-828 t=-0.10 | exits={'target': 0.41, 'stop': 0.36, 'time': 0.23}
+    checks: [x] net>0; [ ] t 1.17 > 2.73; [x] H1 9,051 > 0; [x] H2 3,889 > 0; [x] years>0 6/9 >= 5; [x] long net 7,844 > 0; [x] short net 5,096 > 0; [ ] ES net -2,296 > 0 & t -0.25 > 2  -> FAIL
+
+NWOG_C2_MIRROR_1H
+  NQ                   n= 130 net=$   18,090 avg=$  139.2 win= 59.2% PF=1.86 t= 2.65 Sharpe= 0.89 maxDD=$  -4,979 | long n=64 $6,629 t=1.75 | short n=66 $11,461 t=2.01 | exits={'time': 0.48, 'target': 0.36, 'stop': 0.16}
+    by year: 2016:1,371  2017:274  2018:3,367  2019:3,269  2020:3,044  2021:-651  2022:7,346  2023:70
+  ES                   n= 109 net=$    5,216 avg=$   47.9 win= 53.2% PF=1.31 t= 1.02 Sharpe= 0.34 maxDD=$  -3,774 | long n=45 $1,070 t=0.50 | short n=64 $4,146 t=0.89 | exits={'time': 0.62, 'target': 0.24, 'stop': 0.14}
+    checks: [x] net>0; [ ] t 2.65 > 2.73; [x] H1 7,286 > 0; [x] H2 10,804 > 0; [x] years>0 7/9 >= 5; [x] long net 6,629 > 0; [x] short net 11,461 > 0; [ ] ES net 5,216 > 0 & t 1.02 > 2  -> FAIL
+
+NWOG_C3_HOLD_1H
+  NQ                   n= 130 net=$   23,980 avg=$  184.5 win= 53.8% PF=2.02 t= 2.56 Sharpe= 0.86 maxDD=$  -4,979 | long n=64 $8,384 t=1.66 | short n=66 $15,596 t=1.97 | exits={'time': 0.8, 'stop': 0.2}
+    by year: 2016:706  2017:274  2018:2,372  2019:2,189  2020:7,899  2021:-631  2022:12,006  2023:-835
+  ES                   n= 109 net=$    7,966 avg=$   73.1 win= 51.4% PF=1.45 t= 1.25 Sharpe= 0.42 maxDD=$  -4,336 | long n=45 $3,308 t=1.20 | short n=64 $4,659 t=0.81 | exits={'time': 0.84, 'stop': 0.16}
+    checks: [x] net>0; [ ] t 2.56 > 2.73; [x] H1 5,671 > 0; [x] H2 18,309 > 0; [x] years>0 6/9 >= 5; [x] long net 8,384 > 0; [x] short net 15,596 > 0; [ ] ES net 7,966 > 0 & t 1.25 > 2  -> FAIL
+
+NWOG_C4_RUN
+  NQ                   n= 130 net=$    7,720 avg=$   59.4 win= 36.2% PF=1.13 t= 0.47 Sharpe= 0.16 maxDD=$ -16,263 | long n=64 $2,934 t=0.38 | short n=66 $4,786 t=0.33 | exits={'stop': 0.57, 'time': 0.43}
+    by year: 2016:336  2017:494  2018:-1,038  2019:4,064  2020:389  2021:-96  2022:3,091  2023:480
+  ES                   n= 109 net=$   -1,358 avg=$  -12.5 win= 34.9% PF=0.97 t=-0.10 Sharpe=-0.03 maxDD=$  -9,847 | long n=45 $2,220 t=0.31 | short n=64 $-3,578 t=-0.32 | exits={'stop': 0.52, 'time': 0.48}
+    checks: [x] net>0; [ ] t 0.47 > 2.73; [x] H1 6,701 > 0; [x] H2 1,019 > 0; [x] years>0 6/9 >= 5; [x] long net 2,934 > 0; [x] short net 4,786 > 0; [ ] ES net -1,358 > 0 & t -0.10 > 2  -> FAIL
+
+DWOG_C1_MIRROR
+  NQ                   n= 176 net=$   11,391 avg=$   64.7 win= 60.8% PF=1.40 t= 1.67 Sharpe= 0.56 maxDD=$  -3,732 | long n=93 $2,958 t=0.68 | short n=83 $8,433 t=1.60 | exits={'target': 0.6, 'stop': 0.39, 'time': 0.01}
+    by year: 2015:-324  2016:416  2017:248  2018:-747  2019:2,164  2020:4,097  2021:1,025  2022:3,047  2023:1,465
+  ES                   n= 107 net=$    4,492 avg=$   42.0 win= 56.1% PF=1.30 t= 1.11 Sharpe= 0.37 maxDD=$  -2,796 | long n=52 $2,312 t=0.97 | short n=55 $2,180 t=0.66 | exits={'target': 0.56, 'stop': 0.42, 'time': 0.02}
+    checks: [x] net>0; [ ] t 1.67 > 2.73; [x] H1 1,410 > 0; [x] H2 9,981 > 0; [x] years>0 7/9 >= 5; [x] long net 2,958 > 0; [x] short net 8,433 > 0; [ ] ES net 4,492 > 0 & t 1.11 > 2  -> FAIL
+
+DWOG_C2_MIRROR_1H
+  NQ                   n= 176 net=$   10,191 avg=$   57.9 win= 58.0% PF=1.46 t= 1.97 Sharpe= 0.66 maxDD=$  -2,994 | long n=93 $3,623 t=0.98 | short n=83 $6,568 t=1.81 | exits={'target': 0.49, 'stop': 0.3, 'time': 0.2}
+    by year: 2015:-324  2016:86  2017:518  2018:283  2019:1,994  2020:3,922  2021:1,700  2022:1,412  2023:600
+  ES                   n= 107 net=$    5,067 avg=$   47.4 win= 54.2% PF=1.44 t= 1.62 Sharpe= 0.54 maxDD=$  -1,840 | long n=52 $2,250 t=1.08 | short n=55 $2,818 t=1.20 | exits={'target': 0.47, 'stop': 0.31, 'time': 0.22}
+    checks: [x] net>0; [ ] t 1.97 > 2.73; [x] H1 2,095 > 0; [x] H2 8,096 > 0; [x] years>0 8/9 >= 5; [x] long net 3,623 > 0; [x] short net 6,568 > 0; [ ] ES net 5,067 > 0 & t 1.62 > 2  -> FAIL
+
+DWOG_C3_HOLD_1H
+  NQ                   n= 176 net=$   15,461 avg=$   87.8 win= 44.3% PF=1.57 t= 1.82 Sharpe= 0.61 maxDD=$  -2,784 | long n=93 $7,698 t=1.13 | short n=83 $7,763 t=1.53 | exits={'time': 0.61, 'stop': 0.39}
+    by year: 2015:-324  2016:-89  2017:168  2018:-67  2019:2,684  2020:1,682  2021:1,925  2022:8,452  2023:1,030
+  ES                   n= 107 net=$    1,980 avg=$   18.5 win= 43.0% PF=1.15 t= 0.52 Sharpe= 0.17 maxDD=$  -2,084 | long n=52 $2,200 t=0.82 | short n=55 $-220 t=-0.08 | exits={'time': 0.62, 'stop': 0.38}
+    checks: [x] net>0; [ ] t 1.82 > 2.73; [x] H1 740 > 0; [x] H2 14,721 > 0; [x] years>0 6/9 >= 5; [x] long net 7,698 > 0; [x] short net 7,763 > 0; [ ] ES net 1,980 > 0 & t 0.52 > 2  -> FAIL
+
+DWOG_C4_RUN
+  NQ                   n= 176 net=$   21,061 avg=$  119.7 win= 19.9% PF=1.42 t= 1.15 Sharpe= 0.39 maxDD=$ -10,489 | long n=93 $21,518 t=1.29 | short n=83 $-457 t=-0.06 | exits={'stop': 0.79, 'time': 0.21}
+    by year: 2015:-324  2016:-984  2017:758  2018:-2,592  2019:-1,981  2020:8,522  2021:-5,635  2022:17,097  2023:6,200
+  ES                   n= 107 net=$    9,654 avg=$   90.2 win= 23.4% PF=1.39 t= 0.99 Sharpe= 0.33 maxDD=$  -4,232 | long n=52 $8,524 t=1.12 | short n=55 $1,130 t=0.19 | exits={'stop': 0.74, 'time': 0.26}
+    checks: [x] net>0; [ ] t 1.15 > 2.73; [ ] H1 -3,680 > 0; [x] H2 24,741 > 0; [ ] years>0 4/9 >= 5; [x] long net 21,518 > 0; [ ] short net -457 > 0; [ ] ES net 9,654 > 0 & t 0.99 > 2  -> FAIL
+
+DEV PASSERS: none
+HOLD-OUT NOT OPENED. VERDICT: NO EDGE.

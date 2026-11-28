@@ -1,0 +1,7 @@
+date,rule,position,entry,exit,gross_pts,net_$,cumulative_$,status
+2026-11-25,ON_LONG,1.0,26104.25,26240.25,136.0,2701.0,2701.0,ok
+2026-11-25,ON_SMA200,0.0,26104.25,26240.25,0.0,0.0,0.0,ok
+2026-11-26,ON_LONG,,,,,,2701.0,skipped: incomplete RTH session (early close/gap)
+2026-11-26,ON_SMA200,,,,,,0.0,skipped: incomplete RTH session (early close/gap)
+2026-11-27,ON_LONG,,,,,,2701.0,skipped: incomplete RTH session (early close/gap)
+2026-11-27,ON_SMA200,,,,,,0.0,skipped: incomplete RTH session (early close/gap)

@@ -1,0 +1,162 @@
+=== CME OPENING GAPS — PREREG_GAP.md. Hold-out (D >= 2023-12-01) sealed: outcomes not computed.
+NQ NWOG: skips={'timing': 88, 'small': 291, 'roll': 15}  kept (all dates)=227  DEV=130  hold-out=97
+NQ DWOG: skips={'timing': 289, 'small': 1770, 'roll': 28}  kept (all dates)=395  DEV=176  hold-out=219
+ES NWOG: skips={'timing': 90, 'small': 328, 'roll': 21}  kept (all dates)=182  DEV=109  hold-out=73
+ES DWOG: skips={'timing': 324, 'small': 1914, 'roll': 22}  kept (all dates)=222  DEV=107  hold-out=115
+
+================ ROUND 0 — EVENT STUDY (NQ, DEV) ================
+
+NWOG: n=130  median |G|=29.9 pts  median |G|/ATR=0.135  gap-up share=0.49
+  bucket    P(L)   P(M)    diff   p_perm  p_bonf    P(L)|up  P(M)|up  P(L)|dn  P(M)|dn
+  60m      0.200  0.408  -0.208   0.0010  0.0080      0.234    0.406    0.167    0.409
+  03:00    0.446  0.585  -0.138   0.0368  0.2943      0.438    0.625    0.455    0.545
+  08:00    0.538  0.685  -0.146   0.0278  0.2224      0.562    0.750    0.515    0.621
+  09:30    0.569  0.715  -0.146   0.0242  0.1936      0.562    0.781    0.576    0.652
+  PATH (touched events):
+    L: n=74  median ext-away before touch=0.84|G|  share ext>=0.5|G|=0.68  share ext>=1|G|=0.42  median min-to-touch=177  touched in first bar=0.14
+      touch hour ET: 18:0.35 19:0.07 20:0.09 21:0.07 22:0.07 23:0.01 0:0.03 1:0.04 2:0.05 3:0.09 4:0.01 5:0.03 6:0.00 7:0.03 8:0.05 9:0.00
+    M: n=93  median ext-away before touch=0.39|G|  share ext>=0.5|G|=0.44  share ext>=1|G|=0.22  median min-to-touch=23  touched in first bar=0.20
+      touch hour ET: 18:0.57 19:0.03 20:0.10 21:0.05 22:0.02 23:0.01 0:0.00 1:0.02 2:0.01 3:0.03 4:0.04 5:0.02 6:0.01 7:0.03 8:0.03 9:0.01
+  FAILURE (not touched by 09:30):
+    L: unfilled n=56 (0.43)  median run-away=1.94|G|  share run-away>2|G|=0.50
+      median filled vs unfilled: gap_atr=0.103/0.230  range_regime=0.949/0.994  vol30=0.997/1.346  asia_range=3.436/1.620
+      share gap-up 0.49/0.50  prior-wk up 0.41/0.50  holiday-wk 0.05/0.05
+      fill rate by gap_atr quintile: Q1:0.77 Q2:0.69 Q3:0.65 Q4:0.62 Q5:0.12
+    M: unfilled n=37 (0.28)  median run-away=1.53|G|  share run-away>2|G|=0.35
+      median filled vs unfilled: gap_atr=0.103/0.268  range_regime=1.018/0.924  vol30=1.116/1.163  asia_range=3.160/1.522
+      share gap-up 0.54/0.38  prior-wk up 0.39/0.59  holiday-wk 0.06/0.03
+      fill rate by gap_atr quintile: Q1:0.92 Q2:0.92 Q3:0.81 Q4:0.46 Q5:0.46
+
+DWOG: n=176  median |G|=13.8 pts  median |G|/ATR=0.055  gap-up share=0.53
+  bucket    P(L)   P(M)    diff   p_perm  p_bonf    P(L)|up  P(M)|up  P(L)|dn  P(M)|dn
+  60m      0.392  0.580  -0.188   0.0018  0.0144      0.430    0.624    0.349    0.530
+  03:00    0.676  0.812  -0.136   0.0066  0.0528      0.742    0.828    0.602    0.795
+  08:00    0.767  0.852  -0.085   0.0618  0.4943      0.796    0.871    0.735    0.831
+  09:30    0.790  0.869  -0.080   0.0764  0.6111      0.817    0.882    0.759    0.855
+  PATH (touched events):
+    L: n=139  median ext-away before touch=1.04|G|  share ext>=0.5|G|=0.60  share ext>=1|G|=0.50  median min-to-touch=61  touched in first bar=0.17
+      touch hour ET: 18:0.50 19:0.13 20:0.09 21:0.06 22:0.00 23:0.02 0:0.01 1:0.01 2:0.04 3:0.04 4:0.00 5:0.01 6:0.01 7:0.05 8:0.02 9:0.01
+    M: n=153  median ext-away before touch=0.35|G|  share ext>=0.5|G|=0.45  share ext>=1|G|=0.30  median min-to-touch=13  touched in first bar=0.25
+      touch hour ET: 18:0.67 19:0.09 20:0.08 21:0.03 22:0.04 23:0.00 0:0.01 1:0.00 2:0.02 3:0.02 4:0.01 5:0.01 6:0.01 7:0.00 8:0.02 9:0.00
+  FAILURE (not touched by 09:30):
+    L: unfilled n=37 (0.21)  median run-away=4.96|G|  share run-away>2|G|=0.78
+      median filled vs unfilled: gap_atr=0.051/0.089  range_regime=1.066/1.019  vol30=1.178/2.503  asia_range=6.688/3.450
+      share gap-up 0.55/0.46  prior-wk up 0.47/0.43  holiday-wk 0.03/0.00
+      fill rate by DOW (0=Mon): 0:0.81 1:0.74 2:0.84 3:0.77
+      fill rate by gap_atr quintile: Q1:0.92 Q2:0.91 Q3:0.91 Q4:0.69 Q5:0.51
+    M: unfilled n=23 (0.13)  median run-away=4.36|G|  share run-away>2|G|=0.70
+      median filled vs unfilled: gap_atr=0.053/0.177  range_regime=1.053/1.041  vol30=1.204/2.053  asia_range=6.629/2.795
+      share gap-up 0.54/0.48  prior-wk up 0.45/0.57  holiday-wk 0.02/0.04
+      fill rate by DOW (0=Mon): 0:0.90 1:0.95 2:0.89 3:0.77
+      fill rate by gap_atr quintile: Q1:0.89 Q2:0.97 Q3:0.94 Q4:0.94 Q5:0.60
+
+================ ROUND 1 — RULES (DEV 2015-01..2023-11), $19/trade ================
+
+NWOG_IMMEDIATE
+  NQ real (to L)         n=  130 net=$   -17,880 avg=$ -137.5 win= 37.7% PF= 0.69 t= -1.61 Sharpe=-0.54 maxDD=$  -18,641  exits={'stop': 0.56, 'target': 0.33, 'time': 0.11}
+    by year: 2016:-1,964  2017:-741  2018:-2,098  2019:-5,701  2020:924  2021:1,409  2022:-7,649  2023:-2,060
+  NQ control (to M)      n=  130 net=$    12,940 avg=$   99.5 win= 61.5% PF= 1.31 t=  1.17 Sharpe= 0.39 maxDD=$  -10,934  exits={'target': 0.56, 'stop': 0.33, 'time': 0.11}
+    by year: 2016:1,736  2017:589  2018:1,642  2019:5,169  2020:-2,026  2021:-2,131  2022:6,471  2023:1,490
+  ES real (to L)         n=  109 net=$    -1,846 avg=$  -16.9 win= 47.7% PF= 0.95 t= -0.20 Sharpe=-0.07 maxDD=$   -7,610
+  ES control (to M)      n=  109 net=$    -2,296 avg=$  -21.1 win= 51.4% PF= 0.93 t= -0.25 Sharpe=-0.08 maxDD=$   -9,248
+  PASS BAR NWOG_IMMEDIATE: H1=$-10,229 H2=$-7,651
+     [ ] net>0
+     [ ] t>2.7
+     [ ] H1>0
+     [ ] H2>0
+     [ ] yrs>0 >= 5/9 (2)
+     [ ] control net 12,940 <= 0.5*real
+     [ ] ES net -1,846 >0 & t -0.20 >2
+     -> FAIL
+
+NWOG_EXTENSION
+  NQ real (to L)         n=  111 net=$     3,298 avg=$   29.7 win= 27.0% PF= 1.11 t=  0.31 Sharpe= 0.10 maxDD=$   -9,880  exits={'stop': 0.71, 'target': 0.19, 'time': 0.1}
+    by year: 2016:-546  2017:-3  2018:428  2019:-993  2020:3,593  2021:1,318  2022:-274  2023:-223
+  NQ control (to M)      n=   97 net=$    -4,268 avg=$  -44.0 win= 32.0% PF= 0.84 t= -0.63 Sharpe=-0.21 maxDD=$  -12,366  exits={'stop': 0.66, 'target': 0.24, 'time': 0.1}
+    by year: 2016:-284  2017:66  2018:-1,414  2019:-463  2020:-4,963  2021:-2,406  2022:2,034  2023:3,162
+  ES real (to L)         n=   84 net=$     7,960 avg=$   94.8 win= 34.5% PF= 1.45 t=  1.12 Sharpe= 0.37 maxDD=$   -3,885
+  ES control (to M)      n=   84 net=$    -5,258 avg=$  -62.6 win= 32.1% PF= 0.74 t= -1.05 Sharpe=-0.35 maxDD=$   -8,715
+  PASS BAR NWOG_EXTENSION: H1=$-3,040 H2=$6,338
+     [x] net>0
+     [ ] t>2.7
+     [ ] H1>0
+     [x] H2>0
+     [ ] yrs>0 >= 5/9 (3)
+     [x] control net -4,268 <= 0.5*real
+     [ ] ES net 7,960 >0 & t 1.12 >2
+     -> FAIL
+
+DWOG_IMMEDIATE
+  NQ real (to L)         n=  176 net=$   -18,819 avg=$ -106.9 win= 38.1% PF= 0.58 t= -2.76 Sharpe=-0.92 maxDD=$  -20,449  exits={'stop': 0.61, 'target': 0.38, 'time': 0.01}
+    by year: 2015:286  2016:-644  2017:-362  2018:253  2019:-2,696  2020:-6,623  2021:-1,785  2022:-4,833  2023:-2,415
+  NQ control (to M)      n=  176 net=$    11,391 avg=$   64.7 win= 60.8% PF= 1.40 t=  1.67 Sharpe= 0.56 maxDD=$   -3,732  exits={'target': 0.6, 'stop': 0.39, 'time': 0.01}
+    by year: 2015:-324  2016:416  2017:248  2018:-747  2019:2,164  2020:4,097  2021:1,025  2022:3,047  2023:1,465
+  ES real (to L)         n=  107 net=$   -10,708 avg=$ -100.1 win= 39.3% PF= 0.54 t= -2.67 Sharpe=-0.89 maxDD=$  -11,582
+  ES control (to M)      n=  107 net=$     4,492 avg=$   42.0 win= 56.1% PF= 1.30 t=  1.11 Sharpe= 0.37 maxDD=$   -2,796
+  PASS BAR DWOG_IMMEDIATE: H1=$-2,550 H2=$-16,269
+     [ ] net>0
+     [ ] t>2.7
+     [ ] H1>0
+     [ ] H2>0
+     [ ] yrs>0 >= 5/9 (2)
+     [ ] control net 11,391 <= 0.5*real
+     [ ] ES net -10,708 >0 & t -2.67 >2
+     -> FAIL
+
+DWOG_EXTENSION
+  NQ real (to L)         n=  160 net=$   -12,022 avg=$  -75.1 win= 18.8% PF= 0.54 t= -2.69 Sharpe=-0.90 maxDD=$  -12,327  exits={'stop': 0.81, 'target': 0.18, 'time': 0.01}
+    by year: 2016:-742  2017:-376  2018:-756  2019:-1,484  2020:1,926  2021:-1,098  2022:-5,974  2023:-3,519
+  NQ control (to M)      n=  149 net=$      -111 avg=$   -0.7 win= 28.2% PF= 0.99 t= -0.02 Sharpe=-0.01 maxDD=$   -3,896  exits={'stop': 0.71, 'target': 0.27, 'time': 0.02}
+    by year: 2015:-172  2016:370  2017:-204  2018:-1,296  2019:1,031  2020:-2,015  2021:270  2022:529  2023:1,375
+  ES real (to L)         n=   99 net=$    -2,112 avg=$  -21.3 win= 22.2% PF= 0.85 t= -0.59 Sharpe=-0.20 maxDD=$   -5,064
+  ES control (to M)      n=   89 net=$       -41 avg=$   -0.5 win= 29.2% PF= 1.00 t= -0.01 Sharpe=-0.00 maxDD=$   -1,795
+  PASS BAR DWOG_EXTENSION: H1=$-2,538 H2=$-9,485
+     [ ] net>0
+     [ ] t>2.7
+     [ ] H1>0
+     [ ] H2>0
+     [ ] yrs>0 >= 5/9 (1)
+     [ ] control net -111 <= 0.5*real
+     [ ] ES net -2,112 >0 & t -0.59 >2
+     -> FAIL
+
+================ ROUND 2 — ML ONE SHOT (walk-forward 2018..2023-11) ================
+
+NWOG_ML: OOS events=120 base fill rate=0.600  AUC NQ=0.568  AUC ES=0.541  selected (p>0.65)=30
+  calibration (bin: n, mean pred, realised): (0.0, 0.2]: 12, 0.20, 0.67  (0.2, 0.4]: 6, 0.30, 0.33  (0.4, 0.6]: 68, 0.46, 0.54  (0.6, 0.8]: 26, 0.71, 0.73  (0.8, 1.0]: 8, 0.84, 0.75
+  NQ ML real             n=   30 net=$   -12,345 avg=$ -411.5 win= 20.0% PF= 0.18 t= -4.61 Sharpe=-1.90 maxDD=$  -12,783
+    by year: 2022:-8,949  2023:-3,396
+  NQ ML control          n=   30 net=$    11,205 avg=$  373.5 win= 80.0% PF= 4.81 t=  4.19 Sharpe= 1.72 maxDD=$     -729
+  NQ all IMMEDIATE 2018+ n=  120 net=$   -15,175 avg=$ -126.5 win= 39.2% PF= 0.73 t= -1.37 Sharpe=-0.56 maxDD=$  -18,138
+  ES ML real             n=    7 net=$     1,342 avg=$  191.7 win= 71.4% PF= 2.12 t=  0.91 Sharpe= 0.37 maxDD=$     -606
+  PASS BAR NWOG_ML: H1=$0 H2=$-12,345
+     [x] AUC 0.568 > 0.55
+     [ ] net>0
+     [ ] t>2.7
+     [ ] H1>0
+     [ ] H2>0
+     [ ] yrs>0 >= 4/6 (0)
+     [ ] control net 11,205 <= 0.5*real
+     [ ] ES net 1,342 >0 & t 0.91 >2
+     -> FAIL
+
+DWOG_ML: OOS events=166 base fill rate=0.795  AUC NQ=0.644  AUC ES=0.373  selected (p>0.65)=162
+  calibration (bin: n, mean pred, realised): (0.4, 0.6]: 3, 0.54, 0.33  (0.6, 0.8]: 95, 0.73, 0.74  (0.8, 1.0]: 68, 0.93, 0.90
+  NQ ML real             n=  162 net=$   -17,243 avg=$ -106.4 win= 38.3% PF= 0.58 t= -2.61 Sharpe=-1.07 maxDD=$  -18,762
+    by year: 2018:253  2019:-2,696  2020:-6,623  2021:-1,785  2022:-4,833  2023:-1,559
+  NQ ML control          n=  162 net=$    10,347 avg=$   63.9 win= 60.5% PF= 1.39 t=  1.56 Sharpe= 0.64 maxDD=$   -3,732
+  NQ all IMMEDIATE 2018+ n=  166 net=$   -18,099 avg=$ -109.0 win= 38.0% PF= 0.57 t= -2.68 Sharpe=-1.10 maxDD=$  -20,449
+  ES ML real             n=   95 net=$   -11,218 avg=$ -118.1 win= 36.8% PF= 0.48 t= -2.93 Sharpe=-1.21 maxDD=$  -11,716
+  PASS BAR DWOG_ML: H1=$-9,066 H2=$-8,177
+     [x] AUC 0.644 > 0.55
+     [ ] net>0
+     [ ] t>2.7
+     [ ] H1>0
+     [ ] H2>0
+     [ ] yrs>0 >= 4/6 (1)
+     [ ] control net 10,347 <= 0.5*real
+     [ ] ES net -11,218 >0 & t -2.93 >2
+     -> FAIL
+
+PASSED ALL DEV STAGES: none
+HOLD-OUT NOT OPENED. VERDICT: NO EDGE.

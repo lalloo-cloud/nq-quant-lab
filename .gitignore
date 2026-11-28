@@ -1,0 +1,10 @@
+data/
+data_*/
+*_cache/
+chunks/
+logs/
+*.pkl
+*.flag
+.env
+__pycache__/
+*.zip

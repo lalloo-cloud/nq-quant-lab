@@ -1,0 +1,44 @@
+﻿Aligned sessions: 2969  2015-01-02 -> 2026-11-24  roll days: 60
+Variants: 3 (pre-registered, PREREG.md). Cost $19/contract RT, NQ $20/pt, ES $50/pt. z window 60d.
+Split date: 2020-12-10
+
+ALL
+  RV_2        n= 112  net=$  -34,154  avg/trade=$ -304.9  win=48.2%  PF=0.79  t=-0.80  Sharpe=-0.19  maxDD=$  -77,978
+  RV_2_EXIT0  n=  83  net=$  -12,114  avg/trade=$ -146.0  win=42.2%  PF=0.93  t=-0.23  Sharpe=-0.05  maxDD=$  -64,308
+  RV_3        n=  17  net=$   40,607  avg/trade=$ 2388.6  win=76.5%  PF=4.93  t= 1.71  Sharpe= 0.54  maxDD=$  -10,102
+
+IN-SAMPLE (< 2020-12-10)
+  RV_2        n=  53  net=$    8,411  avg/trade=$  158.7  win=43.4%  PF=1.30  t= 0.55  Sharpe= 0.20  maxDD=$  -12,580
+  RV_2_EXIT0  n=  39  net=$     -712  avg/trade=$  -18.3  win=38.5%  PF=0.98  t=-0.04  Sharpe=-0.02  maxDD=$  -22,998
+  RV_3        n=   7  net=$    6,414  avg/trade=$  916.3  win=85.7%  PF=22.89  t= 2.13  Sharpe= 0.53  maxDD=$   -1,813
+
+OUT-OF-SAMPLE (>= 2020-12-10)
+  RV_2        n=  59  net=$  -42,565  avg/trade=$ -721.4  win=52.5%  PF=0.69  t=-1.07  Sharpe=-0.35  maxDD=$  -77,978
+  RV_2_EXIT0  n=  44  net=$  -11,402  avg/trade=$ -259.1  win=45.5%  PF=0.91  t=-0.23  Sharpe=-0.07  maxDD=$  -64,308
+  RV_3        n=  10  net=$   34,193  avg/trade=$ 3419.3  win=70.0%  PF=4.40  t= 1.46  Sharpe= 0.66  maxDD=$  -10,102
+
+Net $ by year (daily MTM, costs at exit):
+         RV_2  RV_2_EXIT0     RV_3
+date                              
+2015    279.0       668.0    259.0
+2016    -48.0     -1591.0    576.0
+2017  -1795.0     -3292.0      0.0
+2018    484.0     -1748.0   2702.0
+2019    364.0        54.0    547.0
+2020   9128.0      5197.0   2330.0
+2021   6732.0     23174.0   6534.0
+2022   -594.0    -12424.0   3140.0
+2023   2833.0      -888.0  -1773.0
+2024   5085.0      6142.0    369.0
+2025 -22752.0     -4638.0    373.0
+2026 -33870.0    -22768.0  25550.0
+
+Correlation of daily P&L to NQ daily return (all days / in-position days only):
+  RV_2        corr_all=+0.093  corr_inpos=+0.179  avg N(ES)=1.06  long-NQ trades=40 short-NQ trades=72
+  RV_2_EXIT0  corr_all=+0.111  corr_inpos=+0.180  avg N(ES)=1.06  long-NQ trades=29 short-NQ trades=54
+  RV_3        corr_all=+0.035  corr_inpos=+0.139  avg N(ES)=1.18  long-NQ trades=7 short-NQ trades=10
+
+PASS BAR: OOS t>3, net>0 both halves, >50% of years positive, |corr|<=0.30
+  RV_2        t>3:False  both halves:False  years 7/12:True  beta:True  -> FAIL
+  RV_2_EXIT0  t>3:False  both halves:False  years 5/12:False  beta:True  -> FAIL
+  RV_3        t>3:False  both halves:True  years 10/11:True  beta:True  -> FAIL

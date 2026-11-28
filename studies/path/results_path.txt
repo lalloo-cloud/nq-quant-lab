@@ -1,0 +1,61 @@
+=== PATH DAY-TYPE CLUSTERING — DEV 2018-01..2023-11 (walk-forward, yearly refit). Costs $19 RT.
+Variants: REAL_60, REAL_90, DECOY_60, DECOY_90; nulls ALWAYS_LONG_60/90. k=4, PCA=3, lean |t|>1.5.
+
+REAL_60          n=   33 net=$       -17 avg=$   -0.5 win= 60.6% PF= 1.00 t= -0.00 Sharpe=-0.00 maxDD=$    -9,804
+   halves: H1=$0  H2=$-17   long days=33 short days=0
+   net by year: 2018:0  2019:0  2020:0  2021:0  2022:0  2023:-17
+   fit 2018: test sizes=[np.int64(38), np.int64(104), np.int64(26), np.int64(69)] train leans=[n=100 mu=-1.3bp t=-0.19 -] [n=297 mu=+4.6bp t=+1.40 -] [n=64 mu=+3.2bp t=+0.32 -] [n=239 mu=+2.1bp t=+0.48 -]
+   fit 2019: test sizes=[np.int64(84), np.int64(22), np.int64(37), np.int64(95)] train leans=[n=325 mu=-2.7bp t=-0.57 -] [n=98 mu=-1.9bp t=-0.23 -] [n=128 mu=+3.3bp t=+0.41 -] [n=386 mu=+2.1bp t=+0.61 -]
+   fit 2020: test sizes=[np.int64(27), np.int64(87), np.int64(19), np.int64(104)] train leans=[n=159 mu=+2.7bp t=+0.40 -] [n=403 mu=-2.3bp t=-0.56 -] [n=124 mu=+0.7bp t=+0.10 -] [n=489 mu=+2.5bp t=+0.83 -]
+   fit 2021: test sizes=[np.int64(87), np.int64(25), np.int64(37), np.int64(92)] train leans=[n=581 mu=+3.3bp t=+1.07 -] [n=152 mu=+8.1bp t=+0.96 -] [n=182 mu=+3.9bp t=+0.60 -] [n=497 mu=-4.0bp t=-0.96 -]
+   fit 2022: test sizes=[np.int64(93), np.int64(29), np.int64(90), np.int64(27)] train leans=[n=599 mu=-2.3bp t=-0.61 -] [n=223 mu=+5.4bp t=+0.96 -] [n=666 mu=+2.6bp t=+0.91 -] [n=165 mu=+5.6bp t=+0.68 -]
+   fit 2023: test sizes=[np.int64(89), np.int64(19), np.int64(77), np.int64(33)] train leans=[n=748 mu=+1.2bp t=+0.40 -] [n=211 mu=+2.2bp t=+0.29 -] [n=678 mu=-3.3bp t=-0.88 -] [n=255 mu=+9.3bp t=+1.56 L]
+   permutation (1000 block-shuffles of outcomes): |t_null| 50%=0.42 95%=1.72  p(|t_null|>=|t|)=0.776
+
+ALWAYS_LONG_60   n= 1410 net=$    24,575 avg=$   17.4 win= 54.3% PF= 1.02 t=  0.28 Sharpe= 0.12 maxDD=$   -46,344
+   halves: H1=$-11,738  H2=$36,313   long days=1410 short days=0
+   net by year: 2018:-28,168  2019:4,053  2020:12,377  2021:13,996  2022:-30,401  2023:52,718
+
+DECOY_60         n=  109 net=$    -5,341 avg=$  -49.0 win= 49.5% PF= 0.90 t= -0.40 Sharpe=-0.17 maxDD=$   -11,691
+   halves: H1=$-5,341  H2=$0   long days=109 short days=0
+   net by year: 2018:-5,341  2019:0  2020:0  2021:0  2022:0  2023:0
+   fit 2018: test sizes=[np.int64(91), np.int64(5), np.int64(32), np.int64(109)] train leans=[n=315 mu=+4.9bp t=+1.33 -] [n=21 mu=-26.1bp t=-1.50 -] [n=72 mu=-8.7bp t=-0.97 -] [n=292 mu=+5.4bp t=+1.62 L]
+   fit 2019: test sizes=[np.int64(35), np.int64(122), np.int64(5), np.int64(76)] train leans=[n=163 mu=-3.7bp t=-0.50 -] [n=479 mu=+2.6bp t=+0.79 -] [n=14 mu=-57.0bp t=-1.28 -] [n=281 mu=+1.1bp t=+0.25 -]
+   fit 2020: test sizes=[np.int64(38), np.int64(114), np.int64(8), np.int64(77)] train leans=[n=201 mu=-2.6bp t=-0.41 -] [n=585 mu=+1.7bp t=+0.58 -] [n=24 mu=-36.2bp t=-1.29 -] [n=365 mu=+3.3bp t=+0.95 -]
+   fit 2021: test sizes=[np.int64(104), np.int64(37), np.int64(4), np.int64(96)] train leans=[n=681 mu=+1.6bp t=+0.50 -] [n=225 mu=+3.0bp t=+0.41 -] [n=33 mu=-32.3bp t=-1.25 -] [n=473 mu=+2.5bp t=+0.72 -]
+   fit 2022: test sizes=[np.int64(79), np.int64(2), np.int64(54), np.int64(104)] train leans=[n=538 mu=+2.7bp t=+0.84 -] [n=37 mu=-34.5bp t=-1.41 -] [n=273 mu=+3.4bp t=+0.53 -] [n=805 mu=+1.7bp t=+0.60 -]
+   fit 2023: test sizes=[np.int64(37), np.int64(106), np.int64(75), np.int64(0)] train leans=[n=335 mu=-0.3bp t=-0.05 -] [n=902 mu=+0.1bp t=+0.05 -] [n=616 mu=+3.6bp t=+1.10 -] [n=39 mu=-19.6bp t=-0.75 -]
+   permutation (1000 block-shuffles of outcomes): |t_null| 50%=0.48 95%=1.82  p(|t_null|>=|t|)=0.555
+
+REAL_90          n=    0 net=$         0 avg=$    nan win=  nan% PF=  nan t=  0.00 Sharpe= 0.00 maxDD=$         0
+   halves: H1=$0  H2=$0   long days=0 short days=0
+   net by year: 2018:0  2019:0  2020:0  2021:0  2022:0  2023:0
+   fit 2018: test sizes=[np.int64(105), np.int64(27), np.int64(65), np.int64(40)] train leans=[n=301 mu=+3.5bp t=+1.18 -] [n=66 mu=+0.2bp t=+0.02 -] [n=225 mu=+3.3bp t=+0.77 -] [n=108 mu=-0.8bp t=-0.15 -]
+   fit 2019: test sizes=[np.int64(32), np.int64(92), np.int64(24), np.int64(90)] train leans=[n=111 mu=-0.3bp t=-0.04 -] [n=342 mu=-0.8bp t=-0.18 -] [n=107 mu=-3.2bp t=-0.39 -] [n=377 mu=+2.2bp t=+0.71 -]
+   fit 2020: test sizes=[np.int64(91), np.int64(21), np.int64(21), np.int64(104)] train leans=[n=466 mu=+3.1bp t=+1.11 -] [n=105 mu=-4.2bp t=-0.49 -] [n=140 mu=-1.5bp t=-0.22 -] [n=464 mu=-0.3bp t=-0.08 -]
+   fit 2021: test sizes=[np.int64(80), np.int64(36), np.int64(28), np.int64(97)] train leans=[n=565 mu=+3.9bp t=+1.33 -] [n=159 mu=-0.4bp t=-0.06 -] [n=152 mu=+3.2bp t=+0.39 -] [n=536 mu=+0.4bp t=+0.10 -]
+   fit 2022: test sizes=[np.int64(26), np.int64(27), np.int64(83), np.int64(103)] train leans=[n=179 mu=+2.4bp t=+0.32 -] [n=212 mu=+2.3bp t=+0.42 -] [n=631 mu=+3.5bp t=+1.31 -] [n=631 mu=+0.3bp t=+0.08 -]
+   fit 2023: test sizes=[np.int64(19), np.int64(81), np.int64(31), np.int64(87)] train leans=[n=206 mu=-3.5bp t=-0.50 -] [n=715 mu=+0.9bp t=+0.25 -] [n=249 mu=+4.4bp t=+0.79 -] [n=722 mu=+2.4bp t=+0.83 -]
+   permutation (1000 block-shuffles of outcomes): |t_null| 50%=0.57 95%=1.90  p(|t_null|>=|t|)=1.000
+
+ALWAYS_LONG_90   n= 1410 net=$    72,820 avg=$   51.6 win= 54.5% PF= 1.07 t=  0.89 Sharpe= 0.38 maxDD=$   -38,356
+   halves: H1=$11,402  H2=$61,418   long days=1410 short days=0
+   net by year: 2018:-24,503  2019:1,223  2020:34,682  2021:13,211  2022:-18,876  2023:67,083
+
+DECOY_90         n=    0 net=$         0 avg=$    nan win=  nan% PF=  nan t=  0.00 Sharpe= 0.00 maxDD=$         0
+   halves: H1=$0  H2=$0   long days=0 short days=0
+   net by year: 2018:0  2019:0  2020:0  2021:0  2022:0  2023:0
+   fit 2018: test sizes=[np.int64(96), np.int64(81), np.int64(43), np.int64(17)] train leans=[n=301 mu=+1.6bp t=+0.50 -] [n=228 mu=+4.4bp t=+1.09 -] [n=118 mu=-5.3bp t=-1.09 -] [n=53 mu=+16.0bp t=+1.41 -]
+   fit 2019: test sizes=[np.int64(88), np.int64(30), np.int64(100), np.int64(20)] train leans=[n=342 mu=+3.0bp t=+0.70 -] [n=118 mu=-3.9bp t=-0.51 -] [n=386 mu=-0.0bp t=-0.00 -] [n=91 mu=-3.9bp t=-0.39 -]
+   fit 2020: test sizes=[np.int64(89), np.int64(24), np.int64(99), np.int64(25)] train leans=[n=446 mu=+2.0bp t=+0.57 -] [n=115 mu=-3.3bp t=-0.39 -] [n=488 mu=+0.1bp t=+0.05 -] [n=126 mu=+0.8bp t=+0.12 -]
+   fit 2021: test sizes=[np.int64(93), np.int64(25), np.int64(93), np.int64(30)] train leans=[n=595 mu=+2.2bp t=+0.71 -] [n=138 mu=+4.7bp t=+0.48 -] [n=532 mu=+3.0bp t=+0.84 -] [n=147 mu=-4.9bp t=-0.73 -]
+   fit 2022: test sizes=[np.int64(102), np.int64(20), np.int64(27), np.int64(90)] train leans=[n=625 mu=+2.2bp t=+0.66 -] [n=160 mu=+7.7bp t=+0.88 -] [n=178 mu=-2.5bp t=-0.41 -] [n=690 mu=+1.7bp t=+0.60 -]
+   fit 2023: test sizes=[np.int64(92), np.int64(70), np.int64(37), np.int64(19)] train leans=[n=712 mu=+2.1bp t=+0.60 -] [n=767 mu=+1.3bp t=+0.46 -] [n=227 mu=+2.1bp t=+0.34 -] [n=186 mu=-1.1bp t=-0.14 -]
+   permutation (1000 block-shuffles of outcomes): |t_null| 50%=0.53 95%=1.68  p(|t_null|>=|t|)=1.000
+
+=== PASS BAR (REAL only, stop at first failure)
+REAL_60: 1) DEV net>0, t>2.5, both halves>0, >=4/6 yrs>0: net=-17 t=-0.00 H1=0 H2=-17 yrs+=0/6 -> FAIL
+REAL_90: 1) DEV net>0, t>2.5, both halves>0, >=4/6 yrs>0: net=0 t=0.00 H1=0 H2=0 yrs+=0/6 -> FAIL
+
+REAL variants passing stages 1-4: none
+HOLD-OUT NOT OPENED. VERDICT: NO EDGE.
